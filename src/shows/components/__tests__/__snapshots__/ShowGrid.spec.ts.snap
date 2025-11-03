@@ -1,0 +1,80 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ShowGrid.vue > should match snapshot with shows 1`] = `
+"<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 md:gap-6">
+  <div class="animate-fade-in h-full"><a data-v-197e7174="" href="/show/1" class="group cursor-pointer transform transition-all duration-300 hover:scale-105 h-full">
+      <div data-v-197e7174="" class="card overflow-hidden h-full flex flex-col">
+        <!-- Image -->
+        <div data-v-197e7174="" class="relative aspect-[3/4] overflow-hidden flex-shrink-0"><img data-v-197e7174="" src="https://example.com/image-medium.jpg" alt="Test Show" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" loading="lazy"><!-- Rating Badge -->
+          <div data-v-197e7174="" class="absolute top-2 right-2 bg-black/70 backdrop-blur-sm text-white px-2 py-1 rounded-lg text-xs font-medium flex items-center space-x-1" data-testid="rating-badge"><svg data-v-197e7174="" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star-icon lucide-star w-3 h-3 fill-yellow-400 text-yellow-400">
+              <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path>
+            </svg><span data-v-197e7174="">8.5</span></div><!-- Overlay -->
+          <div data-v-197e7174="" class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div><!-- Play Button -->
+          <div data-v-197e7174="" class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div data-v-197e7174="" class="bg-primary-600 hover:bg-primary-700 text-white p-3 rounded-full transform scale-75 group-hover:scale-100 transition-transform duration-300"><svg data-v-197e7174="" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play-icon lucide-play w-6 h-6 fill-current">
+                <polygon points="6 3 20 12 6 21 6 3"></polygon>
+              </svg></div>
+          </div>
+        </div><!-- Content -->
+        <div data-v-197e7174="" class="p-4 flex flex-col flex-grow">
+          <h3 data-v-197e7174="" class="font-semibold text-content-primary text-lg mb-2 line-clamp-2 group-hover:text-primary-400 transition-colors duration-200 flex-shrink-0">Test Show</h3>
+          <div data-v-197e7174="" class="flex items-center justify-between text-sm text-content-secondary mb-2 flex-shrink-0"><span data-v-197e7174="">2020</span><span data-v-197e7174="" class="capitalize">running</span></div><!-- Genres -->
+          <div data-v-197e7174="" class="flex flex-wrap gap-1 mb-3 flex-shrink-0"><span data-v-197e7174="" class="px-2 py-1 bg-surface-700 text-content-secondary text-xs rounded-full" data-testid="genre-tag">Drama</span><span data-v-197e7174="" class="px-2 py-1 bg-surface-700 text-content-secondary text-xs rounded-full" data-testid="genre-tag">Action</span></div><!-- Summary Preview -->
+          <div data-v-197e7174="" class="flex-grow flex items-start">
+            <p data-v-197e7174="" class="text-content-tertiary text-sm line-clamp-3">This is a test show summary.</p>
+          </div>
+        </div>
+      </div>
+    </a></div>
+  <div class="animate-fade-in h-full"><a data-v-197e7174="" href="/show/2" class="group cursor-pointer transform transition-all duration-300 hover:scale-105 h-full">
+      <div data-v-197e7174="" class="card overflow-hidden h-full flex flex-col">
+        <!-- Image -->
+        <div data-v-197e7174="" class="relative aspect-[3/4] overflow-hidden flex-shrink-0"><img data-v-197e7174="" src="https://example.com/image-medium.jpg" alt="Another Show" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" loading="lazy"><!-- Rating Badge -->
+          <div data-v-197e7174="" class="absolute top-2 right-2 bg-black/70 backdrop-blur-sm text-white px-2 py-1 rounded-lg text-xs font-medium flex items-center space-x-1" data-testid="rating-badge"><svg data-v-197e7174="" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star-icon lucide-star w-3 h-3 fill-yellow-400 text-yellow-400">
+              <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path>
+            </svg><span data-v-197e7174="">7.2</span></div><!-- Overlay -->
+          <div data-v-197e7174="" class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div><!-- Play Button -->
+          <div data-v-197e7174="" class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div data-v-197e7174="" class="bg-primary-600 hover:bg-primary-700 text-white p-3 rounded-full transform scale-75 group-hover:scale-100 transition-transform duration-300"><svg data-v-197e7174="" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play-icon lucide-play w-6 h-6 fill-current">
+                <polygon points="6 3 20 12 6 21 6 3"></polygon>
+              </svg></div>
+          </div>
+        </div><!-- Content -->
+        <div data-v-197e7174="" class="p-4 flex flex-col flex-grow">
+          <h3 data-v-197e7174="" class="font-semibold text-content-primary text-lg mb-2 line-clamp-2 group-hover:text-primary-400 transition-colors duration-200 flex-shrink-0">Another Show</h3>
+          <div data-v-197e7174="" class="flex items-center justify-between text-sm text-content-secondary mb-2 flex-shrink-0"><span data-v-197e7174="">2020</span><span data-v-197e7174="" class="capitalize">running</span></div><!-- Genres -->
+          <div data-v-197e7174="" class="flex flex-wrap gap-1 mb-3 flex-shrink-0"><span data-v-197e7174="" class="px-2 py-1 bg-surface-700 text-content-secondary text-xs rounded-full" data-testid="genre-tag">Comedy</span></div><!-- Summary Preview -->
+          <div data-v-197e7174="" class="flex-grow flex items-start">
+            <p data-v-197e7174="" class="text-content-tertiary text-sm line-clamp-3">This is a test show summary.</p>
+          </div>
+        </div>
+      </div>
+    </a></div>
+  <div class="animate-fade-in h-full"><a data-v-197e7174="" href="/show/3" class="group cursor-pointer transform transition-all duration-300 hover:scale-105 h-full">
+      <div data-v-197e7174="" class="card overflow-hidden h-full flex flex-col">
+        <!-- Image -->
+        <div data-v-197e7174="" class="relative aspect-[3/4] overflow-hidden flex-shrink-0"><img data-v-197e7174="" src="https://example.com/image-medium.jpg" alt="Third Show" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" loading="lazy"><!-- Rating Badge -->
+          <div data-v-197e7174="" class="absolute top-2 right-2 bg-black/70 backdrop-blur-sm text-white px-2 py-1 rounded-lg text-xs font-medium flex items-center space-x-1" data-testid="rating-badge"><svg data-v-197e7174="" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star-icon lucide-star w-3 h-3 fill-yellow-400 text-yellow-400">
+              <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path>
+            </svg><span data-v-197e7174="">9.1</span></div><!-- Overlay -->
+          <div data-v-197e7174="" class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div><!-- Play Button -->
+          <div data-v-197e7174="" class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div data-v-197e7174="" class="bg-primary-600 hover:bg-primary-700 text-white p-3 rounded-full transform scale-75 group-hover:scale-100 transition-transform duration-300"><svg data-v-197e7174="" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play-icon lucide-play w-6 h-6 fill-current">
+                <polygon points="6 3 20 12 6 21 6 3"></polygon>
+              </svg></div>
+          </div>
+        </div><!-- Content -->
+        <div data-v-197e7174="" class="p-4 flex flex-col flex-grow">
+          <h3 data-v-197e7174="" class="font-semibold text-content-primary text-lg mb-2 line-clamp-2 group-hover:text-primary-400 transition-colors duration-200 flex-shrink-0">Third Show</h3>
+          <div data-v-197e7174="" class="flex items-center justify-between text-sm text-content-secondary mb-2 flex-shrink-0"><span data-v-197e7174="">2020</span><span data-v-197e7174="" class="capitalize">running</span></div><!-- Genres -->
+          <div data-v-197e7174="" class="flex flex-wrap gap-1 mb-3 flex-shrink-0"><span data-v-197e7174="" class="px-2 py-1 bg-surface-700 text-content-secondary text-xs rounded-full" data-testid="genre-tag">Thriller</span><span data-v-197e7174="" class="px-2 py-1 bg-surface-700 text-content-secondary text-xs rounded-full" data-testid="genre-tag">Mystery</span></div><!-- Summary Preview -->
+          <div data-v-197e7174="" class="flex-grow flex items-start">
+            <p data-v-197e7174="" class="text-content-tertiary text-sm line-clamp-3">This is a test show summary.</p>
+          </div>
+        </div>
+      </div>
+    </a></div>
+</div>"
+`;
+
+exports[`ShowGrid.vue > should match snapshot without shows 1`] = `"<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 md:gap-6"></div>"`;

@@ -1,0 +1,135 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* CSS Variables for theming */
+:root {
+  /* Dark theme (default) */
+  --color-surface-50: 248 250 252;
+  --color-surface-100: 241 245 249;
+  --color-surface-200: 226 232 240;
+  --color-surface-300: 203 213 225;
+  --color-surface-400: 148 163 184;
+  --color-surface-500: 100 116 139;
+  --color-surface-600: 71 85 105;
+  --color-surface-700: 51 65 85;
+  --color-surface-800: 30 41 59;
+  --color-surface-900: 15 23 42;
+
+  --color-content-primary: 255 255 255;
+  --color-content-secondary: 203 213 225;
+  --color-content-tertiary: 148 163 184;
+  --color-content-inverse: 15 23 42;
+
+  --color-border-primary: 51 65 85;
+  --color-border-secondary: 30 41 59;
+}
+
+/* Light theme overrides */
+[data-theme="light"] {
+  --color-surface-50: 15 23 42;
+  --color-surface-100: 30 41 59;
+  --color-surface-200: 51 65 85;
+  --color-surface-300: 71 85 105;
+  --color-surface-400: 100 116 139;
+  --color-surface-500: 148 163 184;
+  --color-surface-600: 203 213 225;
+  --color-surface-700: 226 232 240;
+  --color-surface-800: 241 245 249;
+  --color-surface-900: 248 250 252;
+
+  --color-content-primary: 15 23 42;
+  --color-content-secondary: 71 85 105;
+  --color-content-tertiary: 100 116 139;
+  --color-content-inverse: 255 255 255;
+
+  --color-border-primary: 226 232 240;
+  --color-border-secondary: 241 245 249;
+}
+
+@layer base {
+  * {
+    @apply border-border-primary;
+  }
+
+  body {
+    @apply bg-surface-900 text-content-primary font-sans;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-700 hover:bg-surface-600 text-content-primary font-medium py-2 px-4 rounded-lg transition-colors duration-200 cursor-pointer;
+  }
+
+  .card {
+    @apply bg-surface-800 rounded-xl shadow-lg border border-border-primary;
+  }
+
+  .input-field {
+    @apply bg-surface-800 border border-border-primary text-content-primary placeholder-content-tertiary rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+  }
+}
+
+@layer utilities {
+  .scroll-mt-32 {
+    scroll-margin-top: 8rem;
+  }
+
+  .scroll-mt-48 {
+    scroll-margin-top: 12rem;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-surface-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-surface-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-surface-500;
+}
+
+/* Loading animation */
+.loading-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgb(var(--color-surface-800)) 25%,
+    rgb(var(--color-surface-700)) 50%,
+    rgb(var(--color-surface-800)) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}

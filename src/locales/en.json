@@ -1,0 +1,90 @@
+{
+  "navigation": {
+    "home": "Home",
+    "search": "Search",
+    "showHub": "ShowHub"
+  },
+  "search": {
+    "placeholder": "Quick search...",
+    "title": "Search TV Shows",
+    "subtitle": "Find your next favorite show",
+    "inputPlaceholder": "Search for TV shows...",
+    "searching": "Searching for \"{query}\"...",
+    "noResults": "No shows found",
+    "noResultsMessage": "We couldn't find any shows matching \"{query}\". Try a different search term.",
+    "startSearch": "Start your search",
+    "startSearchMessage": "Enter a show name above to discover amazing TV shows",
+    "clearSearch": "Clear Search",
+    "clear": "Clear",
+    "searchResults": "Search Results",
+    "found": "found",
+    "searchFailed": "Search failed",
+    "tryAgain": "Try Again"
+  },
+  "home": {
+    "title": "Discover Amazing",
+    "titleHighlight": "TV Shows",
+    "subtitle": "Explore thousands of TV shows by genre, discover new favorites, and dive deep into the world of entertainment.",
+    "startExploring": "Start Exploring",
+    "page": "Page",
+    "browseByGenre": "Browse TV shows by genre",
+    "showsAcrossGenres": "{count} shows across {genreCount} genres on this page",
+    "noShows": "No shows found",
+    "noShowsMessage": "This page doesn't contain any shows. Try navigating to a different page.",
+    "totalEpisodes": "Total Episodes",
+    "showsPerPage": "~250 shows per page",
+    "jumpTo": "Jump to:",
+    "go": "Go",
+    "firstPage": "First Page",
+    "previousPage": "Previous Page",
+    "nextPage": "Next Page",
+    "lastPage": "Last Page"
+  },
+  "showDetails": {
+    "back": "Back",
+    "failedToLoad": "Failed to load show",
+    "goHome": "Go Home",
+    "overview": "Overview",
+    "showInformation": "Show Information",
+    "network": "Network",
+    "schedule": "Schedule",
+    "language": "Language",
+    "type": "Type",
+    "episodes": "Episodes",
+    "cast": "Cast",
+    "externalLinks": "External Links",
+    "officialSite": "Official Site",
+    "at": "at"
+  },
+  "genres": {
+    "browseByGenre": "Browse by Genre",
+    "scrollLeft": "Scroll Left",
+    "scrollRight": "Scroll Right"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "of": "of {total}",
+    "loadMore": "Load More Shows",
+    "loadingMore": "Loading more shows...",
+    "allLoaded": "All shows loaded",
+    "allLoadedMessage": "You've reached the end of our TV show collection!",
+    "scrollToLoadMore": "Scroll down or click to load more",
+    "min": "min",
+    "running": "running",
+    "ended": "ended",
+    "pageNotFound": "Page Not Found",
+    "pageNotFoundDescription": "The page you are looking for does not exist.",
+    "goHome": "Go Home"
+  },
+  "theme": {
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "language": {
+    "english": "English",
+    "dutch": "Nederlands",
+    "switchLanguage": "Switch language"
+  }
+}

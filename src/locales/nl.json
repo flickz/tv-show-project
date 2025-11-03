@@ -1,0 +1,90 @@
+{
+  "navigation": {
+    "home": "Home",
+    "search": "Zoeken",
+    "showHub": "ShowHub"
+  },
+  "search": {
+    "placeholder": "Snel zoeken...",
+    "title": "TV-shows zoeken",
+    "subtitle": "Vind je volgende favoriete serie",
+    "inputPlaceholder": "Zoek naar TV-shows...",
+    "searching": "Zoeken naar \"{query}\"...",
+    "noResults": "Geen shows gevonden",
+    "noResultsMessage": "We konden geen shows vinden die overeenkomen met \"{query}\". Probeer een andere zoekterm.",
+    "startSearch": "Begin je zoekopdracht",
+    "startSearchMessage": "Voer hierboven een serienaam in om geweldige TV-shows te ontdekken",
+    "clearSearch": "Zoekopdracht wissen",
+    "clear": "Wissen",
+    "searchResults": "Zoekresultaten",
+    "found": "gevonden",
+    "searchFailed": "Zoeken mislukt",
+    "tryAgain": "Opnieuw proberen"
+  },
+  "home": {
+    "title": "Ontdek geweldige",
+    "titleHighlight": "TV-shows",
+    "subtitle": "Verken duizenden TV-shows per genre, ontdek nieuwe favorieten en duik diep in de wereld van entertainment.",
+    "startExploring": "Begin met verkennen",
+    "page": "Pagina",
+    "browseByGenre": "Blader door TV-shows per genre",
+    "showsAcrossGenres": "{count} shows verdeeld over {genreCount} genres op deze pagina",
+    "noShows": "Geen shows gevonden",
+    "noShowsMessage": "Deze pagina bevat geen shows. Probeer naar een andere pagina te navigeren.",
+    "totalEpisodes": "Totaal afleveringen",
+    "showsPerPage": "~250 shows per pagina",
+    "jumpTo": "Ga naar:",
+    "go": "Ga",
+    "firstPage": "Eerste pagina",
+    "previousPage": "Vorige pagina",
+    "nextPage": "Volgende pagina",
+    "lastPage": "Laatste pagina"
+  },
+  "showDetails": {
+    "back": "Terug",
+    "failedToLoad": "Laden van show mislukt",
+    "goHome": "Naar home",
+    "overview": "Overzicht",
+    "showInformation": "Show informatie",
+    "network": "Netwerk",
+    "schedule": "Schema",
+    "language": "Taal",
+    "type": "Type",
+    "episodes": "Afleveringen",
+    "cast": "Cast",
+    "externalLinks": "Externe links",
+    "officialSite": "Officiële site",
+    "at": "om"
+  },
+  "genres": {
+    "browseByGenre": "Blader per genre",
+    "scrollLeft": "Scroll links",
+    "scrollRight": "Scroll rechts"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Er is iets misgegaan",
+    "retry": "Opnieuw proberen",
+    "of": "van {total}",
+    "loadMore": "Meer shows laden",
+    "loadingMore": "Meer shows laden...",
+    "allLoaded": "Alle shows geladen",
+    "allLoadedMessage": "Je hebt het einde van onze TV-show collectie bereikt!",
+    "scrollToLoadMore": "Scroll naar beneden of klik om meer te laden",
+    "min": "min",
+    "running": "lopend",
+    "ended": "beëindigd",
+    "pageNotFound": "Pagina niet gevonden",
+    "pageNotFoundDescription": "De pagina die je zoekt bestaat niet.",
+    "goHome": "Naar home"
+  },
+  "theme": {
+    "switchToLight": "Schakel naar lichte modus",
+    "switchToDark": "Schakel naar donkere modus"
+  },
+  "language": {
+    "english": "English",
+    "dutch": "Nederlands",
+    "switchLanguage": "Taal wijzigen"
+  }
+}
