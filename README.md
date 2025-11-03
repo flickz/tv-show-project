@@ -15,7 +15,7 @@ This is a web application that allows users to browse, search, and view details 
 
 ### Prerequisites
 
-- **Node.js**: `v22.x` or higher
+- **Node.js**: `v22.x` or higher (recommended: `nvm use`)
 
 ## Getting Started
 
